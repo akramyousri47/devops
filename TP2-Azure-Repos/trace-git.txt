@@ -1,0 +1,103 @@
+Workspace: /tmp/tmp.2ejUR8DVuC
+Initialized empty Git repository in /tmp/tmp.2ejUR8DVuC/azure-simulation.git/
+Cloning into '/tmp/tmp.2ejUR8DVuC/MyAgileProject'...
+warning: You appear to have cloned an empty repository.
+done.
+[master (root-commit) 81a46f0] Initial console project
+ 5 files changed, 15 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 MyConsole/MyConsole.csproj
+ create mode 100644 MyConsole/Program.cs
+ create mode 100644 README.md
+ create mode 100644 Test.txt
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+Switched to a new branch 'develop'
+[develop 5b9cb3d] Add develop file
+ 1 file changed, 1 insertion(+)
+ create mode 100644 develop.txt
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+ * [new branch]      develop -> develop
+branch 'develop' set up to track 'origin/develop'.
+Switched to a new branch 'feature/login'
+[feature/login 48142b6] Add login feature
+ 1 file changed, 1 insertion(+)
+ create mode 100644 login.txt
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+ * [new branch]      feature/login -> feature/login
+branch 'feature/login' set up to track 'origin/feature/login'.
+Switched to branch 'develop'
+Your branch is up to date with 'origin/develop'.
+Merge made by the 'ort' strategy.
+ login.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 login.txt
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+   5b9cb3d..43493e9  develop -> develop
+Switched to a new branch 'feature/addhelp'
+[feature/addhelp f1cf9c2] Add help documentation
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+ * [new branch]      feature/addhelp -> feature/addhelp
+branch 'feature/addhelp' set up to track 'origin/feature/addhelp'.
+[feature/addhelp d4ead21] Refine help documentation
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+   f1cf9c2..d4ead21  feature/addhelp -> feature/addhelp
+Switched to branch 'develop'
+Your branch is up to date with 'origin/develop'.
+[develop 5a8cbfc] Independent help edit
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Auto-merging MyConsole/Program.cs
+CONFLICT (content): Merge conflict in MyConsole/Program.cs
+Automatic merge failed; fix conflicts and then commit the result.
+On branch develop
+Your branch is ahead of 'origin/develop' by 1 commit.
+  (use "git push" to publish your local commits)
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   MyConsole/Program.cs
+
+no changes added to commit (use "git add" and/or "git commit -a")
+using System;
+Console.WriteLine("Hello world!");
+<<<<<<< HEAD
+Console.WriteLine("Help: developer version");
+=======
+Console.WriteLine("Usage: app_name [options] required");
+>>>>>>> feature/addhelp
+[develop 6ba878b] Resolve help merge conflict
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+   43493e9..6ba878b  develop -> develop
+Switched to a new branch 'feature/addhelp-review'
+[feature/addhelp-review c91daae] Prepare documentation review
+ 1 file changed, 2 insertions(+)
+To /tmp/tmp.2ejUR8DVuC/azure-simulation.git
+ * [new branch]      feature/addhelp-review -> feature/addhelp-review
+branch 'feature/addhelp-review' set up to track 'origin/feature/addhelp-review'.
+Switched to branch 'develop'
+Your branch is up to date with 'origin/develop'.
+* c91daae Prepare documentation review
+*   6ba878b Resolve help merge conflict
+|\  
+| * d4ead21 Refine help documentation
+| * f1cf9c2 Add help documentation
+* | 5a8cbfc Independent help edit
+|/  
+*   43493e9 Merge login
+|\  
+| * 48142b6 Add login feature
+|/  
+* 5b9cb3d Add develop file
+* 81a46f0 Initial console project
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+Local simulation complete; create the real pull request on Azure.
